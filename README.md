@@ -2,6 +2,7 @@
 i created a snake game by using c language for my project work
 
 ------CONTROLS------
+
 W A S D (small or capital)
 
 ARROW KEYS
